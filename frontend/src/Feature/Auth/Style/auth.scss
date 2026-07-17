@@ -1,0 +1,187 @@
+// Style Variables
+$primary: #4f46e5;
+$primary-hover: #4338ca;
+$background: #f9fafb;
+$card-bg: #ffffff;
+$text-dark: #111827;
+$text-muted: #4b5563;
+$border-color: #d1d5db;
+$error-color: #aa1a1a;
+$radius: 8px;
+$shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$transition: all 0.2s ease-in-out;
+
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: $background;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+  box-sizing: border-box;
+  background-image: linear-gradient(135deg, #e6ea66 0%, #4b59a2 100%);
+
+  
+  .login-card {
+    background: $card-bg;
+    padding: 40px;
+    border-radius: $radius;
+    box-shadow: $shadow;
+    width: 100%;
+    max-width: 400px;
+    background-image: linear-gradient(135deg, #5ac19e 0%, #b04da7 100%);
+
+    .login-header {
+      text-align: center;
+      margin-bottom: 32px;
+
+      h2 {
+        color: $text-dark;
+        font-size: 26px;
+        font-weight: 700;
+        margin: 0 0 8px 0;
+      }
+
+      p {
+        color: $text-muted;
+        font-size: 14px;
+        margin: 0;
+      }
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+
+      label {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 14px;
+        font-weight: 500;
+        color: $text-dark;
+      }
+
+      input[type="email"],
+      input[type="password"],
+      input[type="text"] {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1px solid $border-color;
+        border-radius: $radius;
+        font-size: 15px;
+        transition: $transition;
+        outline: none;
+
+        &:focus {
+          outline: none;
+          border-color: $primary;
+          box-shadow: 0 0 0 3px rgba($primary, 0.15);
+        }
+
+        &.input-error {
+          border-color: $error-color;
+          
+          &:focus {
+            box-shadow: 0 0 0 3px rgba($error-color, 0.15);
+          }
+        }
+      }
+
+      .password-wrapper {
+        position: relative;
+
+        .toggle-btn {
+          position: absolute;
+          right: 12px;
+          top: 67%;
+          transform: translateY(-50%);
+          background: none;
+          border: none;
+          color: $text-muted;
+          cursor: pointer;
+          font-size: 13px;
+          font-weight: 500;
+          padding: 4px;
+
+          &:hover {
+            color: $text-dark;
+          }
+        }
+      }
+
+      .error-text {
+        color: $error-color;
+        font-size: 12px;
+        margin-top: 4px;
+        display: block;
+      }
+    }
+
+    .form-options {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      font-size: 14px;
+
+      .remember-me {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        color: $text-muted;
+        user-select: none;
+
+        input {
+          cursor: pointer;
+          width: 16px;
+          height: 16px;
+          accent-color: $primary;
+        }
+      }
+
+      .forgot-password {
+        color: $primary;
+        text-decoration: none;
+        font-weight: 500;
+        transition: $transition;
+
+        &:hover {
+          color: $primary-hover;
+          text-decoration: underline;
+        }
+      }
+    }
+
+    
+
+    .submit-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: $primary;
+      color: white;
+      border: none;
+      border-radius: $radius;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: $transition;
+
+      &:hover {
+        background-color: $primary-hover;
+      }
+
+      &:active {
+        transform: scale(0.98);
+      }
+
+      .Sing-in{
+        text-decoration: none;
+        color: white;
+      }
+
+      
+    }
+  }
+}
+
